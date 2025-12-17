@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2025-12-17 14:45:11.502051",
+    "rating": 2,
+    "review": "Rating: 2\nReview: The delivery was late and food was cold.\n",
+    "ai_response": "Dear valued customer,\n\nThank you for taking the time to share your feedback about your recent experience with our restaurant. We apologize for the inconvenience caused by the late delivery and the cold food. This is not the level of service we strive to provide, and we're truly sorry that we fell short.\n\nWe would like to assure you that we take these issues seriously and are taking steps to prevent such incidents in the future. We value your loyalty and appreciate your feedback, which helps us to improve our services.\n\nIf you would like to discuss this further or would like a refund or compensation for your experience, please don't hesitate to contact us directly. We're committed to making things right and would be happy to serve you better in the future.\n\nThank you for your understanding, and we hope to have the opportunity to serve you better soon.\n\nBest regards, [Your Restaurant Name]"
+  },
+  {
+    "timestamp": "2025-12-17 14:48:04.651622",
+    "rating": 1,
+    "review": "Worst experience ever. The food was cold and the delivery was extremely late.\n\n",
+    "ai_response": "Dear valued customer,\n\nThank you for taking the time to share your feedback about your recent experience with our restaurant. We're truly sorry to hear that your meal was not up to our usual standards and that it was delivered late. We understand how frustrating this must have been for you.\n\nWe take all complaints seriously and would like to make things right. Could you please contact us directly so we can investigate this incident further and offer you a suitable resolution? Your satisfaction is our top priority, and we're committed to providing you with the best possible experience.\n\nIf you could provide us with more details about your order and the delivery time, it would be greatly appreciated. We value your feedback and would like to learn from this experience to prevent similar issues in the future.\n\nThank you for your patience and understanding, and we look forward to the opportunity to serve you better.\n\nBest regards, [Your Restaurant Name]"
+  },
+  {
+    "timestamp": "2025-12-17 14:48:21.616512",
+    "rating": 2,
+    "review": "The service was slow and staff seemed uninterested, though the food tasted okay.\n",
+    "ai_response": "Dear valued customer,\n\nThank you for taking the time to share your feedback about your recent visit to our establishment. We apologize for the slow service and the impression that our staff seemed uninterested. This is not the level of service we strive to provide, and we're truly sorry that we fell short of your expectations.\n\nWe're glad to hear that the food tasted okay, as we take great pride in the quality of our dishes. However, we understand that a good dining experience goes beyond just the food, and we'll be using your feedback to improve our service and ensure that our staff are providing the level of attention and care that our customers deserve.\n\nIf you would be willing, we'd love the opportunity to serve you better in the future. Please let us know if there's anything we can do to make things right, and we'll do our best to make it happen.\n\nThank you again for your feedback, and we hope to have the chance to serve you better in the future.\n\nBest regards, [Your Name]"
+  },
+  {
+    "timestamp": "2025-12-17 14:48:39.944568",
+    "rating": 3,
+    "review": "The food was decent but nothing special. Service was average.\n\n",
+    "ai_response": "Dear valued customer,\n\nThank you for taking the time to share your feedback about your recent visit to our establishment. We appreciate your honesty and apologize if our food and service did not meet your expectations.\n\nWe're glad to hear that you found our food to be decent, and we're sorry that it didn't exceed your expectations. We're constantly working to improve our menu and offerings, and your feedback will be taken into consideration.\n\nRegarding our service, we apologize if it seemed average. We strive to provide exceptional service to all our customers, and it's clear that we fell short in your case. We'll use this as an opportunity to retrain our staff and ensure that every customer receives the level of service they deserve.\n\nIf you're willing, we'd love the chance to serve you better in the future. Please let us know if there's anything specific we can do to improve your experience. Your feedback is invaluable to us, and we appreciate your loyalty.\n\nThank you again for your review, and we hope to have the chance to serve you better in the future.\n\nBest regards,\n[Your Name]"
+  },
+  {
+    "timestamp": "2025-12-17 14:48:56.146028",
+    "rating": 4,
+    "review": "Really good food and friendly staff, but the waiting time was a bit long.\n",
+    "ai_response": "\"Dear valued customer, \n\nThank you for taking the time to share your experience with us. We're thrilled to hear that you enjoyed our food and found our staff to be friendly. We apologize for the waiting time being a bit longer than expected. We're constantly working to improve our service and appreciate your feedback. We hope to see you again soon and have the opportunity to serve you better. \n\nBest regards, [Your Name]\""
+  },
+  {
+    "timestamp": "2025-12-17 14:49:11.819209",
+    "rating": 5,
+    "review": "Amazing experience! The food was delicious and the service was excellent.\n",
+    "ai_response": "\"Thank you so much for taking the time to share your wonderful experience with us. We're thrilled to hear that you enjoyed our food and received excellent service. Your kind words mean a lot to us, and we're grateful for customers like you who make our job so rewarding. We look forward to serving you again soon!\""
+  }
+]
